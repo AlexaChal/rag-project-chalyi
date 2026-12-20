@@ -1,27 +1,20 @@
-# Віртуальні середовища
 .venv/
 venv/
 env/
 
-# Кеш та скомпільовані файли Python
 __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
 
-# Змінні середовища та секрети
 .env
 .env.*
 
-# Локальні дані та векторна база (щоб не заливати великі файли)
 data/raw/*
 !data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
 chroma_db/
 *.chroma
 
-# Налаштування редакторів та ОС
 .vscode/
 .idea/
 .DS_Store
