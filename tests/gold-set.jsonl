@@ -1,0 +1,35 @@
+{"id": "q01", "type": "simple", "query": "How can HMM parameters be chosen using critical points for gesture recognition from motion capture data?", "relevant_chunk_ids": ["1110.6287::chunk_0"], "should_refuse": false}
+{"id": "q02", "type": "simple", "query": "What robust independence test is proposed for constraint-based causal structure learning?", "relevant_chunk_ids": ["1212.2464::chunk_0"], "should_refuse": false}
+{"id": "q03", "type": "simple", "query": "How do matrix insertion-deletion systems work in formal languages?", "relevant_chunk_ids": ["1012.5248::chunk_0"], "should_refuse": false}
+{"id": "q04", "type": "simple", "query": "What is local component analysis and how is it used?", "relevant_chunk_ids": ["1109.0093::chunk_0"], "should_refuse": false}
+{"id": "q05", "type": "simple", "query": "Is classification margin preserved after applying random projection?", "relevant_chunk_ids": ["1206.4651::chunk_0"], "should_refuse": false}
+{"id": "q06", "type": "simple", "query": "How can regret be reduced using online conditioning?", "relevant_chunk_ids": ["1002.4862::chunk_0"], "should_refuse": false}
+{"id": "q07", "type": "simple", "query": "How does cluster behavior compare across k-means, EM, and k*-means algorithms?", "relevant_chunk_ids": ["1004.1743::chunk_0"], "should_refuse": false}
+{"id": "q08", "type": "simple", "query": "How to structure relevant feature sets with multiple model learning?", "relevant_chunk_ids": ["1209.0913::chunk_0"], "should_refuse": false}
+{"id": "q09", "type": "simple", "query": "How is computational analysis applied to study collective discourse?", "relevant_chunk_ids": ["1204.3498::chunk_0"], "should_refuse": false}
+{"id": "q10", "type": "simple", "query": "How are fuzzy modeling and NLP applied to Panini's Sanskrit grammar?", "relevant_chunk_ids": ["1006.2835::chunk_0"], "should_refuse": false}
+{"id": "q11", "type": "simple", "query": "How does a contextual-bandit approach improve personalized news article recommendation?", "relevant_chunk_ids": ["1003.0146::chunk_0"], "should_refuse": false}
+{"id": "q12", "type": "simple", "query": "How to perform unsupervised discovery of mid-level discriminative patches?", "relevant_chunk_ids": ["1205.3137::chunk_0"], "should_refuse": false}
+{"id": "q13", "type": "simple", "query": "What computational algorithm composes Sanskrit poetry based on empirical analysis?", "relevant_chunk_ids": ["1003.1455::chunk_0"], "should_refuse": false}
+{"id": "q14", "type": "simple", "query": "How are inverse problems addressed in approximate uniform generation?", "relevant_chunk_ids": ["1211.1722::chunk_0"], "should_refuse": false}
+{"id": "q15", "type": "simple", "query": "What is the state of the art in Signsworld for recognizing and interpreting sign language?", "relevant_chunk_ids": ["1203.4176::chunk_0"], "should_refuse": false}
+{"id": "q16", "type": "simple", "query": "What materials are included in the Russian-Bulgarian comparative dictionary ead?", "relevant_chunk_ids": ["1104.2034::chunk_0"], "should_refuse": false}
+{"id": "q17", "type": "simple", "query": "How does a CHAID-based model predict student performance in educational data mining?", "relevant_chunk_ids": ["1002.1144::chunk_0"], "should_refuse": false}
+{"id": "q18", "type": "simple", "query": "How is Wirtinger's calculus formulated in general Hilbert spaces?", "relevant_chunk_ids": ["1005.5170::chunk_0"], "should_refuse": false}
+{"id": "q19", "type": "simple", "query": "How do inference and plausible reasoning work in NLU with object-oriented semantics?", "relevant_chunk_ids": ["1202.0116::chunk_0"], "should_refuse": false}
+{"id": "q20", "type": "simple", "query": "How do entropy-based discretization and sample size interact in empirical studies?", "relevant_chunk_ids": ["1201.1450::chunk_0"], "should_refuse": false}
+{"id": "q21", "type": "simple", "query": "What is hierarchical exploration for accelerating contextual bandits?", "relevant_chunk_ids": ["1206.6454::chunk_0"], "should_refuse": false}
+{"id": "q22", "type": "simple", "query": "How are ranked bandits in metric spaces used for diverse rankings?", "relevant_chunk_ids": ["1005.5197::chunk_0"], "should_refuse": false}
+{"id": "q23", "type": "simple", "query": "What is the regret analysis of stochastic and nonstochastic multi-armed bandit problems?", "relevant_chunk_ids": ["1204.5721::chunk_0"], "should_refuse": false}
+{"id": "q24", "type": "simple", "query": "How can side observations be leveraged in stochastic bandits?", "relevant_chunk_ids": ["1210.4839::chunk_0"], "should_refuse": false}
+{"id": "q25", "type": "complex", "query": "Compare contextual-bandit news recommendation with hierarchical exploration for accelerating contextual bandits.", "relevant_chunk_ids": ["1003.0146::chunk_0", "1206.6454::chunk_0"], "should_refuse": false}
+{"id": "q26", "type": "complex", "query": "How do ranked bandits and side observations address exploration-exploitation in bandit learning?", "relevant_chunk_ids": ["1005.5197::chunk_0", "1210.4839::chunk_0"], "should_refuse": false}
+{"id": "q27", "type": "complex", "query": "Compare Wirtinger's calculus in general Hilbert spaces with extensions in reproducing kernel Hilbert spaces.", "relevant_chunk_ids": ["1005.5170::chunk_0", "1005.0902::chunk_0"], "should_refuse": false}
+{"id": "q28", "type": "complex", "query": "How are fuzzy modeling and empirical computational algorithms applied to Sanskrit grammar and poetry?", "relevant_chunk_ids": ["1006.2835::chunk_0", "1003.1455::chunk_0"], "should_refuse": false}
+{"id": "q29", "type": "complex", "query": "Compare CHAID-based performance prediction with other data mining approaches for predicting student performance.", "relevant_chunk_ids": ["1002.1144::chunk_0", "1203.3832::chunk_0"], "should_refuse": false}
+{"id": "q30", "type": "complex", "query": "How do residual component analysis and local component analysis relate to dimensionality reduction?", "relevant_chunk_ids": ["1206.4560::chunk_0", "1109.0093::chunk_0"], "should_refuse": false}
+{"id": "q31", "type": "negative", "query": "What is the recipe for traditional Ukrainian borscht?", "relevant_chunk_ids": [], "should_refuse": true}
+{"id": "q32", "type": "negative", "query": "Who won the UEFA Champions League final in 2025?", "relevant_chunk_ids": [], "should_refuse": true}
+{"id": "q33", "type": "negative", "query": "How do I change the oil in a Toyota Corolla 2020?", "relevant_chunk_ids": [], "should_refuse": true}
+{"id": "q34", "type": "negative", "query": "What is the capital city of Australia and its population?", "relevant_chunk_ids": [], "should_refuse": true}
+{"id": "q35", "type": "negative", "query": "Give me a recipe for pistachio ice cream.", "relevant_chunk_ids": [], "should_refuse": true}
