@@ -3,3 +3,5 @@ pyarrow
 beautifulsoup4
 sentence-transformers
 chromadb
+requests
+rank_bm25
